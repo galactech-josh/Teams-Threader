@@ -1,0 +1,14 @@
+# Never commit mailbox exports or the chats generated from them
+*.pst
+*.ost
+*_readable/
+*_pagecount/
+pdf/
+all_messages.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Local app settings
+.pst_chat_export*
