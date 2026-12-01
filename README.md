@@ -1,5 +1,9 @@
 # Teams Threader
 
+[![Download teams_threader.py](https://img.shields.io/badge/Download-teams__threader.py-5E6AD2?style=for-the-badge&logo=python&logoColor=white)](https://github.com/galactech-josh/Teams-Threader/releases/latest/download/teams_threader.py)
+
+[![Latest release](https://img.shields.io/github/v/release/galactech-josh/Teams-Threader?color=5E6AD2)](https://github.com/galactech-josh/Teams-Threader/releases/latest) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-5E6AD2)](LICENSE)
+
 Turn a Microsoft Purview eDiscovery **PST export** of Teams chats into something a person can actually read.
 
 Purview hands you Teams messages as one hidden folder of raw mailbox items. Outlook can't open them, and a PST full of them is unreadable. Teams Threader reads the PST, rebuilds each conversation, and shows it in a Teams-style chat view. From there you can export HTML, PDF and CSV.
@@ -55,6 +59,14 @@ All screenshots use **made-up chats between invented people**. No real data is s
   - [`pywebview`](https://pywebview.flowrl.com/) provides the app window (BSD).
 
 ## Install and run
+
+**Quickest:** click the **Download** button at the top of this page. It saves the single file `teams_threader.py`. Put it anywhere and run it:
+
+```powershell
+python teams_threader.py
+```
+
+**Or clone the repo:**
 
 ```powershell
 git clone https://github.com/galactech-josh/Teams-Threader.git
