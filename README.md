@@ -8,6 +8,30 @@ It runs **entirely offline**. Nothing is uploaded and no network calls are made 
 
 > **Status:** personal project. It has been run against a real Purview export (710 messages, 1:1 and group chats) and the output was checked, but it has not been tested across many tenants or PST variants. Always spot-check results against the source before relying on them.
 
+## Screenshots
+
+All screenshots use **made-up chats between invented people**. No real data is shown.
+
+**Dark and light**
+
+![Teams Threader, dark theme](docs/screenshots/app-dark.png)
+
+![Teams Threader, light theme](docs/screenshots/app-light.png)
+
+**Compact mode** puts each message on one line. This is the same chat as above:
+
+![Teams Threader, compact mode](docs/screenshots/app-compact.png)
+
+**Exports**
+
+| Standard HTML page | Compact HTML page |
+|---|---|
+| ![Exported HTML page](docs/screenshots/export-standard.png) | ![Exported compact HTML page](docs/screenshots/export-compact.png) |
+
+**Mono + compact** is the black-and-white, ink-saving layout used for PDFs and printing:
+
+![Mono and compact export](docs/screenshots/export-mono-compact.png)
+
 ## Features
 
 - **Reads Purview Teams PSTs** and rebuilds conversations by Teams thread ID, so each chat comes out as one transcript.
