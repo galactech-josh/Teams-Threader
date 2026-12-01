@@ -1,5 +1,7 @@
 # Violet Issue
 
+> **Source and credit:** *Violet Issue* was created by [chef](https://designmd.ai/chef) and published on designmd.ai at <https://designmd.ai/chef/violet-issue>. This copy is included in Teams Threader only as the design reference for its interface. All credit for the design belongs to the original author.
+
 ## Overview
 Violet Issue is a precision-engineered design system for issue tracking and project management tools. Built around a distinctive violet accent on deep dark surfaces, it prioritizes speed, keyboard-driven workflows, and information density. The aesthetic is dark, focused, and engineered for developers who spend hours in the interface every day.
 

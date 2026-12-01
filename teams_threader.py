@@ -3,9 +3,14 @@
 teams_threader.py  -  Teams Threader
 
 Reads a Purview eDiscovery PST export, rebuilds Teams chats and shows them in a
-Teams-style viewer (Violet Issue design, accent colours, light/dark). The app window is an HTML UI hosted by pywebview (same
+Teams-style viewer. The app window is an HTML UI hosted by pywebview (same
 approach as SubSleuth); chats can be exported as standalone HTML transcripts, an
-index page, a combined CSV, and PDFs (colour or mono black and white to save ink;\nPDFs are printed offline through Edge or Chrome headless).
+index page, a combined CSV, and PDFs (colour or mono black and white to save ink;
+PDFs are printed offline through Edge or Chrome headless).
+
+Design: the interface follows the "Violet Issue" design system by chef,
+https://designmd.ai/chef/violet-issue  (author: https://designmd.ai/chef).
+Accent colours and light/dark themes are additions on top of it.
 
 Fully offline: no network calls, no external fonts, no telemetry.
 

@@ -192,6 +192,13 @@ The self-test runs fake chats through grouping, filtering, HTML and (if Edge or 
 
 The whole app is one file, `teams_threader.py`, with the UI embedded as HTML. [`violet-issue-DESIGN.md`](violet-issue-DESIGN.md) is the design reference for the interface.
 
+## Credits
+
+- **Design:** the interface follows the **[Violet Issue](https://designmd.ai/chef/violet-issue)** design system by **[chef](https://designmd.ai/chef)** on [designmd.ai](https://designmd.ai). A copy of the spec is included as [`violet-issue-DESIGN.md`](violet-issue-DESIGN.md) with credit at the top. Accent colours, the light theme and the Teams-style chat view were added on top of it.
+- **Libraries:** [`libpff-python`](https://pypi.org/project/libpff-python/) reads the PST, and [`pywebview`](https://pywebview.flowrl.com/) provides the app window.
+
 ## Licence
 
 [MIT](LICENSE) © 2026 Galactech. Free for anyone to use, copy, change and share. Provided as is, with no warranty and no liability.
+
+The licence covers the Teams Threader code. The Violet Issue design spec in `violet-issue-DESIGN.md` belongs to its original author (see [Credits](#credits)).
