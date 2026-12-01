@@ -38,7 +38,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Callable, Iterable
 
-APP_VERSION = "1.0"
+APP_VERSION = "1.0.0"
 
 # ----------------------------------------------------------------------------
 # Model
