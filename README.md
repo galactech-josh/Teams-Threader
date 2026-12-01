@@ -33,9 +33,9 @@ It runs **entirely offline**. Nothing is uploaded and no network calls are made 
 ## Install and run
 
 ```powershell
-git clone https://github.com/<you>/Teams-Threader.git
+git clone https://github.com/galactech-josh/Teams-Threader.git
 cd Teams-Threader
-python pst_chat_export.py
+python teams_threader.py
 ```
 
 If either package is missing, a dialog asks whether to install it. You can also install manually:
@@ -88,7 +88,7 @@ For *All conversations* into a folder:
 Use it without the window:
 
 ```powershell
-python pst_chat_export.py --pst "C:\path\export.pst" --out "C:\out" --users alice bob --pdf mono --compact
+python teams_threader.py --pst "C:\path\export.pst" --out "C:\out" --users alice bob --pdf mono --compact
 ```
 
 | Option | Meaning |
@@ -149,12 +149,12 @@ Identical messages (same sender, time and text) are merged. All times are shown 
 ## Development
 
 ```powershell
-python pst_chat_export.py --selftest --out ./demo
+python teams_threader.py --selftest --out ./demo
 ```
 
 The self-test runs fake chats through grouping, filtering, HTML and (if Edge or Chrome is found) PDF export.
 
-The whole app is one file, `pst_chat_export.py`, with the UI embedded as HTML. [`violet-issue-DESIGN.md`](violet-issue-DESIGN.md) is the design reference for the interface.
+The whole app is one file, `teams_threader.py`, with the UI embedded as HTML. [`violet-issue-DESIGN.md`](violet-issue-DESIGN.md) is the design reference for the interface.
 
 ## Licence
 

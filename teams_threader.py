@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-pst_chat_export.py  -  Teams Reader
+teams_threader.py  -  Teams Threader
 
 Reads a Purview eDiscovery PST export, rebuilds Teams chats and shows them in a
 Teams-style viewer (Violet Issue design, accent colours, light/dark). The app window is an HTML UI hosted by pywebview (same
@@ -10,9 +10,9 @@ index page, a combined CSV, and PDFs (colour or mono black and white to save ink
 Fully offline: no network calls, no external fonts, no telemetry.
 
 Requires:  pip install libpff-python pywebview   (the app offers to install them)
-Run app :  python pst_chat_export.py
-Run CLI :  python pst_chat_export.py --pst export.pst --out C:\\out --users alice bob
-Selftest:  python pst_chat_export.py --selftest --out ./demo   (no PST needed)
+Run app :  python teams_threader.py
+Run CLI :  python teams_threader.py --pst export.pst --out C:\\out --users alice bob
+Selftest:  python teams_threader.py --selftest --out ./demo   (no PST needed)
 
 Timestamps are shown as stored in the PST (UTC).
 """
@@ -575,7 +575,7 @@ THEME_BODY_JS = (
 
 def _topbar(tagline: str) -> str:
     return (
-        "<div class='topbar'><div class='topbar-inner'><span class='brand'>Teams Reader</span>"
+        "<div class='topbar'><div class='topbar-inner'><span class='brand'>Teams Threader</span>"
         "<button id='theme' class='tb' type='button'>Dark mode</button>"
         "<button id='mono' class='tb' type='button' title='Black and white, saves ink'>Mono</button>"
         "<button id='compact' class='tb' type='button' title='One line per message, fewer printed pages'>Compact</button>"
@@ -891,7 +891,7 @@ def selftest(out: str, log: Callable[[str], None]) -> None:
 # ----------------------------------------------------------------------------
 
 APP_HTML = r"""<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
-<title>Teams Reader</title>
+<title>Teams Threader</title>
 <style>
 :root{--bg:#101014;--neu:#1B1B25;--surf:#1F1F2E;--elev:#252536;--bd:#2C2C3A;--tx:#F1F1F4;--mu:#8A8F98;
 --primary:#5E6AD2;--on-primary:#fff;--err:#EB5757;--ok:#3DD68C;
@@ -977,7 +977,7 @@ iframe{flex:1;border:0;width:100%;background:transparent}
 .pi.on{background:var(--sel)}
 @media (max-width:1100px){main{grid-template-columns:300px 1fr}.col.viewer{display:none}}
 </style></head><body>
-<div class="topbar"><span class="brand">Teams <i>Reader</i></span>
+<div class="topbar"><span class="brand">Teams <i>Threader</i></span>
 <span class="tagline">Purview PST to readable Teams chats. Runs offline.</span>
 <button class="btn sm ghost" id="theme">Light mode<kbd>Ctrl T</kbd></button></div>
 <main>
@@ -1341,7 +1341,7 @@ def app() -> None:
     import webview
     api = Api()
     window = webview.create_window(
-        "Teams Reader", html=APP_HTML, js_api=api, width=1280, height=820, min_size=(900, 600),
+        "Teams Threader", html=APP_HTML, js_api=api, width=1280, height=820, min_size=(900, 600),
         background_color=_APP_BG[_load_cfg()["theme"]],
     )
     api.set_window(window)
